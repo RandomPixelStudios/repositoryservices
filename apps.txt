@@ -1,0 +1,3 @@
+# One GitHub repository per line. The .deb and .pkg.tar.zst files of each app's
+# latest release are published in the apt and pacman repositories.
+RandomPixelStudios/PixelCommander
