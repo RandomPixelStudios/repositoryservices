@@ -39,7 +39,7 @@ Add the Random Pixel Studios pacman repository:
 ```sh
 # Add and trust the signing key
 curl -fsSL https://randompixelstudios.github.io/repositoryservices/randompixelstudios.asc | sudo pacman-key --add -
-sudo pacman-key --lsign-key @FPR@
+sudo pacman-key --lsign-key A618CCE0569DE5E250336A9CC42B2AB93BFBAF64
 
 # Add the repository to /etc/pacman.conf
 printf '\n[randompixelstudios]\nServer = https://randompixelstudios.github.io/repositoryservices/arch\n' | sudo tee -a /etc/pacman.conf
@@ -60,7 +60,7 @@ sudo pacman -Syu
 
 | | |
 |---|---|
-| Signing key fingerprint | `@FPR@` |
+| Signing key fingerprint | `A618CCE0569DE5E250336A9CC42B2AB93BFBAF64` |
 | apt repository | `https://randompixelstudios.github.io/repositoryservices/apt` |
 | pacman repository | `https://randompixelstudios.github.io/repositoryservices/arch` |
 | Public key | [randompixelstudios.asc](https://randompixelstudios.github.io/repositoryservices/randompixelstudios.asc) |
@@ -70,7 +70,7 @@ sudo pacman -Syu
 sudo rm /etc/apt/sources.list.d/randompixelstudios.list /usr/share/keyrings/randompixelstudios.gpg
 
 # Remove the pacman repository: delete the [randompixelstudios] section from /etc/pacman.conf, then
-sudo pacman-key --delete @FPR@
+sudo pacman-key --delete A618CCE0569DE5E250336A9CC42B2AB93BFBAF64
 ```
 
 </details>
